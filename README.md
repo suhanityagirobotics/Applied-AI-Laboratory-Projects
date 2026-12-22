@@ -59,7 +59,9 @@ The report documents the laboratory tasks, approaches and observed outputs. Add 
 
 - **Course:** Tools and Technologies of Applied Artificial Intelligence (MEF)
 - **Institution:** Vilnius Tech
+- **Academic level:** First Year
 - **Author:** Suhani Tyagi
+- **Evaluated by:** Mantas Makulavičius
 
 ---
 
